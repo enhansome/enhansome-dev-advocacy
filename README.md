@@ -2298,14 +2298,14 @@ Video channels dedicated to different areas of DevRel:
 
 ## Communities
 
-* [Langflow GitHub](https://github.com/langflow-ai/langflow) ⭐ 157,053 | 🐛 1,382 | 🌐 Python | 📅 2026-12-01
+* [Langflow GitHub](https://github.com/langflow-ai/langflow) ⭐ 157,069 | 🐛 1,393 | 🌐 Python | 📅 2026-12-02
 * [Flowise GitHub](https://github.com/FlowiseAI/Flowise) ⚠️ Archived
-* [Most Impactful RAG Papers](https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/main/research_updates/rag_research_table.md) ⭐ 30,457 | 🐛 9 | 🌐 HTML | 📅 2026-11-02
-* [Awesome Creative Coding](https://github.com/terkelg/awesome-creative-coding) ⭐ 15,679 | 🐛 47 | 🌐 HTML | 📅 2026-07-21
+* [Most Impactful RAG Papers](https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/main/research_updates/rag_research_table.md) ⭐ 30,475 | 🐛 11 | 🌐 HTML | 📅 2026-11-02
+* [Awesome Creative Coding](https://github.com/terkelg/awesome-creative-coding) ⭐ 15,682 | 🐛 50 | 🌐 HTML | 📅 2026-07-21
 * [Awesome Developer Streams](https://github.com/bnb/awesome-developer-streams) ⭐ 8,057 | 🐛 8 | 📅 2026-01-01
 * [RAGHub: A Directory of Tools for Retrieval-Augmented Generation](https://github.com/Andrew-Jang/RAGHub) ⭐ 2,024 | 🐛 8 | 📅 2026-07-28
 * [awesome-websockets](https://github.com/facundofarias/awesome-websockets) ⭐ 1,862 | 🐛 15 | 📅 2026-10-26
-* [Awesome AI SDKs](https://github.com/e2b-dev/awesome-ai-sdks) ⭐ 1,245 | 🐛 324 | 📅 2026-07-09
+* [Awesome AI SDKs](https://github.com/e2b-dev/awesome-ai-sdks) ⭐ 1,245 | 🐛 325 | 📅 2026-07-09
 * [DevOps Chat Rooms](https://github.com/collabnix/devopschatrooms) ⭐ 128 | 🐛 1 | 📅 2023-03-29
 * [Awesome AI Ethics](https://github.com/brandonhimpfen/awesome-ai-ethics) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-09-06
 * [Developer Communities in Europe](https://github.com/LaraKraemer/developer-communities) ⭐ 5 | 🐛 0 | 📅 2025-01-30
@@ -2583,37 +2583,37 @@ Video channels dedicated to different areas of DevRel:
 
 ## Tools & Services
 
-* [TensorFlow GitHub Repository](https://github.com/tensorflow/tensorflow) ⭐ 201,900 | 🐛 3,451 | 🌐 C++ | 📅 2026-12-01
-* [Transformers GitHub Repository](https://github.com/huggingface/transformers) ⭐ 169,457 | 🐛 1,244 | 🌐 Python | 📅 2026-12-01
-* [GitHub - langgenius/dify: Production-ready platform for agentic workflow development. · GitHub](https://github.com/langgenius/dify) ⭐ 162,210 | 🐛 1,354 | 🌐 Python | 📅 2026-12-01
-* [PyTorch GitHub Repository](https://github.com/pytorch/pytorch) ⭐ 105,828 | 🐛 18,774 | 🌐 Python | 📅 2026-12-01
-* [fzf: A command-line fuzzy finder](https://github.com/junegunn/fzf) ⭐ 84,688 | 🐛 342 | 🌐 Go | 📅 2026-12-01
-* [lazygit](https://github.com/jesseduffield/lazygit) ⭐ 84,213 | 🐛 1,085 | 🌐 Go | 📅 2026-12-01
-* [ripgrep](https://github.com/BurntSushi/ripgrep) ⭐ 70,594 | 🐛 87 | 🌐 Rust | 📅 2026-11-24
+* [TensorFlow GitHub Repository](https://github.com/tensorflow/tensorflow) ⭐ 201,975 | 🐛 3,455 | 🌐 C++ | 📅 2026-12-02
+* [Transformers GitHub Repository](https://github.com/huggingface/transformers) ⭐ 169,529 | 🐛 1,235 | 🌐 Python | 📅 2026-12-02
+* [GitHub - langgenius/dify: Production-ready platform for agentic workflow development. · GitHub](https://github.com/langgenius/dify) ⭐ 162,298 | 🐛 1,352 | 🌐 Python | 📅 2026-12-02
+* [PyTorch GitHub Repository](https://github.com/pytorch/pytorch) ⭐ 105,904 | 🐛 18,878 | 🌐 Python | 📅 2026-12-02
+* [fzf: A command-line fuzzy finder](https://github.com/junegunn/fzf) ⭐ 84,733 | 🐛 341 | 🌐 Go | 📅 2026-12-01
+* [lazygit](https://github.com/jesseduffield/lazygit) ⭐ 84,242 | 🐛 1,057 | 🌐 Go | 📅 2026-12-02
+* [ripgrep](https://github.com/BurntSushi/ripgrep) ⭐ 70,678 | 🐛 88 | 🌐 Rust | 📅 2026-11-24
 * [microsoft/autogen: A programming framework for agentic AI](https://github.com/microsoft/autogen) ⚠️ Archived
-* [crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.](https://github.com/crewaiinc/crewai) ⭐ 61,400 | 🐛 1,435 | 🌐 Python | 📅 2026-12-01
-* [Aider](https://github.com/paul-gauthier/aider) ⭐ 50,330 | 🐛 2,008 | 🌐 Python | 📅 2026-05-22
-* [coqui-ai/TTS: a deep learning toolkit for Text-to-Speech](https://github.com/coqui-ai/tts) ⭐ 46,289 | 🐛 3 | 🌐 Python | 📅 2024-08-16
-* [Commander.js](https://github.com/tj/commander.js) ⭐ 28,476 | 🐛 12 | 🌐 JavaScript | 📅 2026-12-01
-* [Kilo Code](https://github.com/kilo-org/kilocode) ⭐ 28,173 | 🐛 1,027 | 🌐 TypeScript | 📅 2026-12-01
-* [deepeval: The LLM Evaluation Framework](https://github.com/confident-ai/deepeval) ⭐ 19,790 | 🐛 954 | 🌐 Python | 📅 2026-12-01
-* [GraphiQL](https://github.com/graphql/graphiql) ⭐ 16,948 | 🐛 400 | 🌐 TypeScript | 📅 2026-12-01
-* [Scalar](https://github.com/scalar/scalar) ⭐ 16,482 | 🐛 25 | 🌐 TypeScript | 📅 2026-12-01
+* [crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.](https://github.com/crewaiinc/crewai) ⭐ 61,440 | 🐛 1,460 | 🌐 Python | 📅 2026-12-02
+* [Aider](https://github.com/paul-gauthier/aider) ⭐ 50,340 | 🐛 2,018 | 🌐 Python | 📅 2026-05-22
+* [coqui-ai/TTS: a deep learning toolkit for Text-to-Speech](https://github.com/coqui-ai/tts) ⭐ 46,294 | 🐛 3 | 🌐 Python | 📅 2024-08-16
+* [Commander.js](https://github.com/tj/commander.js) ⭐ 28,480 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-02
+* [Kilo Code](https://github.com/kilo-org/kilocode) ⭐ 28,183 | 🐛 1,046 | 🌐 TypeScript | 📅 2026-12-02
+* [deepeval: The LLM Evaluation Framework](https://github.com/confident-ai/deepeval) ⭐ 19,847 | 🐛 968 | 🌐 Python | 📅 2026-12-01
+* [GraphiQL](https://github.com/graphql/graphiql) ⭐ 16,950 | 🐛 407 | 🌐 TypeScript | 📅 2026-12-01
+* [Scalar](https://github.com/scalar/scalar) ⭐ 16,487 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-02
 * [Peek (for Linux)](https://github.com/phw/peek) ⚠️ Archived
-* [PySyft](https://github.com/OpenMined/PySyft) ⭐ 10,065 | 🐛 7 | 🌐 Python | 📅 2026-11-30
+* [PySyft](https://github.com/OpenMined/PySyft) ⭐ 10,068 | 🐛 9 | 🌐 Python | 📅 2026-12-02
+* [FinRobot: An Open-Source AI Agent Platform for Financial Applications](https://github.com/ai4finance-foundation/finrobot) ⭐ 8,506 | 🐛 84 | 🌐 Python | 📅 2026-12-01
 * [SockJS - WebSocket emulation](https://github.com/sockjs/sockjs-client) ⭐ 8,503 | 🐛 50 | 🌐 JavaScript | 📅 2026-11-18
-* [FinRobot: An Open-Source AI Agent Platform for Financial Applications](https://github.com/ai4finance-foundation/finrobot) ⭐ 8,500 | 🐛 84 | 🌐 Python | 📅 2026-11-30
-* [Flower](https://github.com/adap/flower) ⭐ 7,230 | 🐛 415 | 🌐 Python | 📅 2026-12-01
+* [Flower](https://github.com/adap/flower) ⭐ 7,233 | 🐛 413 | 🌐 Python | 📅 2026-12-02
 * [write-good](https://github.com/btford/write-good) ⭐ 5,111 | 🐛 25 | 🌐 JavaScript | 📅 2025-03-10
 * [TopoJSON](https://github.com/mbostock/topojson) ⭐ 4,904 | 🐛 16 | 🌐 JavaScript | 📅 2024-09-20
-* [Tokscale](https://github.com/jamesmurdza/awesome-ai-devtools#usage-analytics--cost-tracking) ⭐ 4,001 | 🐛 613 | 📅 2026-08-27
+* [Tokscale](https://github.com/jamesmurdza/awesome-ai-devtools#usage-analytics--cost-tracking) ⭐ 4,001 | 🐛 618 | 📅 2026-08-27
 * [github.com/jpetazzo/container.training](https://github.com/jpetazzo/container.training) ⭐ 3,967 | 🐛 34 | 🌐 Shell | 📅 2026-12-01
-* [Kubetools - Curated List of Kubernetes Tools](https://github.com/collabnix/kubetools) ⭐ 3,493 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-30
-* [Google's Differential Privacy Library](https://github.com/google/differential-privacy) ⭐ 3,380 | 🐛 89 | 🌐 Go | 📅 2026-11-30
+* [Kubetools - Curated List of Kubernetes Tools](https://github.com/collabnix/kubetools) ⭐ 3,494 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-02
+* [Google's Differential Privacy Library](https://github.com/google/differential-privacy) ⭐ 3,381 | 🐛 87 | 🌐 Go | 📅 2026-12-02
 * [Qiskit/qiskit-tutorials](https://github.com/Qiskit/qiskit-tutorials) ⚠️ Archived
-* [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk) ⭐ 2,271 | 🐛 252 | 🌐 Python | 📅 2026-11-30
-* [markdownlint](https://github.com/markdownlint/markdownlint) ⭐ 2,089 | 🐛 110 | 🌐 Ruby | 📅 2026-12-01
-* [Developers Conferences Agenda/list](https://github.com/scraly/developers-conferences-agenda) ⭐ 2,009 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-01
+* [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk) ⭐ 2,271 | 🐛 254 | 🌐 Python | 📅 2026-11-30
+* [markdownlint](https://github.com/markdownlint/markdownlint) ⭐ 2,091 | 🐛 110 | 🌐 Ruby | 📅 2026-12-01
+* [Developers Conferences Agenda/list](https://github.com/scraly/developers-conferences-agenda) ⭐ 2,009 | 🐛 23 | 🌐 JavaScript | 📅 2026-12-02
 * [midjourney-api on GitHub](https://github.com/erictik/midjourney-api) ⭐ 1,866 | 🐛 123 | 🌐 TypeScript | 📅 2026-08-26
 * [Open Source Email Templates](https://github.com/sendwithus/templates) ⭐ 1,812 | 🐛 3 | 🌐 HTML | 📅 2024-03-11
 * [HTMLProofer](https://github.com/gjtorikian/html-proofer) ⭐ 1,648 | 🐛 14 | 🌐 Ruby | 📅 2026-11-30
@@ -2621,7 +2621,7 @@ Video channels dedicated to different areas of DevRel:
 * [gifcurry (for Linux/Mac)](https://github.com/lettier/gifcurry) ⭐ 1,460 | 🐛 42 | 🌐 Haskell | 📅 2021-08-13
 * [vmbrasseur/Public\_Speaking](https://github.com/vmbrasseur/Public_Speaking) ⭐ 1,458 | 🐛 29 | 📅 2024-08-11
 * [webui-stability-api](https://github.com/Stability-AI/webui-stability-api) ⭐ 324 | 🐛 4 | 🌐 Python | 📅 2023-06-28
-* [Kubeflow Model Registry](https://github.com/kubeflow/model-registry) ⭐ 190 | 🐛 51 | 🌐 Go | 📅 2026-11-30
+* [Kubeflow Model Registry](https://github.com/kubeflow/model-registry) ⭐ 190 | 🐛 53 | 🌐 Go | 📅 2026-12-02
 * [Startup Simulator 3000](https://github.com/rungalileo/sdk-examples/tree/main/python/agent/startup-simulator-3000) ⭐ 19 | 🐛 92 | 🌐 Python | 📅 2026-07-08
 * [Panthalia](https://github.com/zackproser/panthalia) ⭐ 11 | 🐛 9 | 🌐 TypeScript | 📅 2024-04-25
 * [celestiaorg/devrel-tools](https://github.com/celestiaorg/devrel-tools) ⚠️ Archived
@@ -3187,35 +3187,35 @@ Video channels dedicated to different areas of DevRel:
 * [Video Production for Content Creators: A Beginner's Guide](https://www.skillshare.com/en/classes/video-production-for-content-creators-a-beginners-guide/1813610308)
 * [What is a Sentence Transformer?](https://www.marqo.ai/course/introduction-to-sentence-transformers)
 * [Writing API documentation training course](https://www.cherryleaf.com/training-courses/documenting-apis-training-course/)
-* [Zero to Mastery Deep Learning with TensorFlow](https://github.com/mrdbourke/tensorflow-deep-learning) ⭐ 5,951 | 🐛 69 | 🌐 Jupyter Notebook | 📅 2024-08-19
+* [Zero to Mastery Deep Learning with TensorFlow](https://github.com/mrdbourke/tensorflow-deep-learning) ⭐ 5,950 | 🐛 69 | 🌐 Jupyter Notebook | 📅 2024-08-19
 * [Zero to Mastery Learn PyTorch for Deep Learning](https://www.learnpytorch.io/)
 
 ## Guides & Resources
 
-* [Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap) ⭐ 373,129 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30
-* [API · AUTOMATIC1111/stable-diffusion-webui Wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API) ⭐ 165,415 | 🐛 2,511 | 🌐 Python | 📅 2026-03-02
-* [Prompt-Engineering-Guide - GitHub](https://github.com/dair-ai/prompt-engineering-guide) ⭐ 80,484 | 🐛 299 | 🌐 MDX | 📅 2026-03-11
-* [How to use the DALL·E API](https://github.com/openai/openai-cookbook/blob/main/examples/dalle/Image_generations_edits_and_variations_with_DALL-E.ipynb) ⭐ 77,583 | 🐛 383 | 🌐 Jupyter Notebook | 📅 2026-12-01
-* [Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines) ⭐ 23,363 | 🐛 183 | 📅 2026-10-30
+* [Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap) ⭐ 373,210 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02
+* [API · AUTOMATIC1111/stable-diffusion-webui Wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API) ⭐ 165,420 | 🐛 2,511 | 🌐 Python | 📅 2026-03-02
+* [Prompt-Engineering-Guide - GitHub](https://github.com/dair-ai/prompt-engineering-guide) ⭐ 80,510 | 🐛 300 | 🌐 MDX | 📅 2026-03-11
+* [How to use the DALL·E API](https://github.com/openai/openai-cookbook/blob/main/examples/dalle/Image_generations_edits_and_variations_with_DALL-E.ipynb) ⭐ 77,606 | 🐛 380 | 🌐 Jupyter Notebook | 📅 2026-12-01
+* [Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines) ⭐ 23,366 | 🐛 182 | 📅 2026-10-30
 * [awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) ⚠️ Archived
-* [Cognitive load is what matters](https://github.com/zakirullin/cognitive-load) ⭐ 12,559 | 🐛 22 | 📅 2026-10-26
+* [Cognitive load is what matters](https://github.com/zakirullin/cognitive-load) ⭐ 12,561 | 🐛 22 | 📅 2026-10-26
 * [Brex's Prompt Engineering Guide](https://github.com/brexhq/prompt-engineering) ⭐ 9,590 | 🐛 5 | 📅 2023-10-23
-* [Financial Machine Learning](https://github.com/firmai/financial-machine-learning) ⭐ 8,849 | 🐛 18 | 🌐 Python | 📅 2025-01-03
-* [gkamradt/langchain-tutorials: Overview and ...](https://github.com/gkamradt/langchain-tutorials) ⭐ 7,490 | 🐛 15 | 🌐 Jupyter Notebook | 📅 2024-08-05
-* [Awesome-Prompt-Engineering - GitHub](https://github.com/promptslab/awesome-prompt-engineering) ⭐ 6,463 | 🐛 153 | 🌐 TypeScript | 📅 2026-11-30
-* [Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) ⭐ 5,985 | 🐛 572 | 🌐 Shell | 📅 2026-11-16
+* [Financial Machine Learning](https://github.com/firmai/financial-machine-learning) ⭐ 8,852 | 🐛 18 | 🌐 Python | 📅 2025-01-03
+* [gkamradt/langchain-tutorials: Overview and ...](https://github.com/gkamradt/langchain-tutorials) ⭐ 7,491 | 🐛 15 | 🌐 Jupyter Notebook | 📅 2024-08-05
+* [Awesome-Prompt-Engineering - GitHub](https://github.com/promptslab/awesome-prompt-engineering) ⭐ 6,465 | 🐛 154 | 🌐 TypeScript | 📅 2026-12-02
+* [Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) ⭐ 5,986 | 🐛 579 | 🌐 Shell | 📅 2026-11-16
 * [Node.js CLI Apps Best Practices](https://github.com/lirantal/nodejs-cli-apps-best-practices) ⭐ 4,152 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-21
-* [Awesome AI-Powered Developer Tools](https://github.com/jamesmurdza/awesome-ai-devtools) ⭐ 4,001 | 🐛 613 | 📅 2026-08-27
+* [Awesome AI-Powered Developer Tools](https://github.com/jamesmurdza/awesome-ai-devtools) ⭐ 4,001 | 🐛 618 | 📅 2026-08-27
 * [Awesome Technical Writing](https://github.com/BolajiAyodeji/awesome-technical-writing) ⭐ 2,335 | 🐛 40 | 📅 2026-07-22
 * [Awesome Developer Experience](https://github.com/workos/awesome-developer-experience) ⚠️ Archived
 * [Awesome Made by Brazilians](https://github.com/felipefialho/awesome-made-by-brazilians) ⭐ 1,894 | 🐛 3 | 📅 2026-09-08
 * [Triton Inference Server Tutorials](https://github.com/triton-inference-server/tutorials) ⭐ 868 | 🐛 30 | 🌐 Python | 📅 2026-11-17
 * [DevRel Tools List](https://github.com/devrelcollective/awesome-devrel) ⭐ 763 | 🐛 9 | 📅 2025-05-09
-* [CNCF Blog Guidelines](https://github.com/cncf/foundation/blob/main/policies-guidance/blog-guidelines.md) ⭐ 702 | 🐛 53 | 🌐 Rich Text Format | 📅 2026-12-01
+* [CNCF Blog Guidelines](https://github.com/cncf/foundation/blob/main/policies-guidance/blog-guidelines.md) ⭐ 702 | 🐛 53 | 🌐 Rich Text Format | 📅 2026-12-02
 * [Awesome LLMs Fine-Tuning](https://github.com/Curated-Awesome-Lists/awesome-llms-fine-tuning) ⭐ 532 | 🐛 14 | 📅 2026-09-04
 * [The Open Source Way Guidebook](https://github.com/theopensourceway/guidebook) ⭐ 214 | 🐛 26 | 📅 2026-10-06
 * [List of developer newsletters (and how to sponsor them)](https://github.com/jackbridger/developer-newsletters) ⭐ 202 | 🐛 5 | 📅 2026-11-19
-* [Common Changelog](https://github.com/vweevers/common-changelog) ⭐ 198 | 🐛 6 | 🌐 JavaScript | 📅 2025-12-17
+* [Common Changelog](https://github.com/vweevers/common-changelog) ⭐ 199 | 🐛 6 | 🌐 JavaScript | 📅 2025-12-17
 * [Open Source Program Office (OSPO) Definition and Guide](https://github.com/todogroup/ospodefinition.org) ⭐ 176 | 🐛 3 | 📅 2024-07-18
 * [Core ML Guide](https://github.com/mikeroyal/CoreML-Guide) ⭐ 95 | 🐛 0 | 🌐 Swift | 📅 2022-02-06
 * [Awesome AI Alignment](https://github.com/dit7ya/awesome-ai-alignment) ⭐ 83 | 🐛 1 | 📅 2023-07-14
@@ -3766,1125 +3766,1125 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 ### Developer Advocacy & Relations
 
 * [angular-developer](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-angular-developer) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/angular-developer) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/angular-developer) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [angular-developer](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-angular-developer) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/angular-developer) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/angular-developer) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [dev-team](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-dev-team) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/dev-team) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/dev-team) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [agent-architecture-audit](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-agent-architecture-audit) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-architecture-audit) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-architecture-audit) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [flox-environments](https://skillsmp.com/creators/affaan-m/ecc/skills-flox-environments) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/flox-environments) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/flox-environments) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [dsh-doc-writing](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-doc-writing) — by deepseek-ai
-  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-doc-writing) ⭐ 289,489 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-doc-writing) ⭐ 290,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
 
 * [dsh-cua-macos-signing](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-cua-macos-signing) — by deepseek-ai
-  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-cua-macos-signing) ⭐ 289,489 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-cua-macos-signing) ⭐ 290,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
 
 * [project-graveyard](https://skillsmp.com/creators/shubhamsaboo/awesome-llm-apps/agent-skills-project-graveyard) — by Shubhamsaboo
-  * [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard) ⭐ 146,461 | 🐛 24 | 🌐 Python | 📅 2026-11-29
+  * [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard) ⭐ 146,593 | 🐛 49 | 🌐 Python | 📅 2026-12-02
 
 * [devex-review](https://skillsmp.com/creators/garrytan/gstack/devex-review) — by garrytan
-  * [GitHub](https://github.com/garrytan/gstack/tree/main/devex-review) ⭐ 143,143 | 🐛 42 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/garrytan/gstack/tree/main/devex-review) ⭐ 143,253 | 🐛 50 | 🌐 TypeScript | 📅 2026-12-02
 
 * [plan-devex-review](https://skillsmp.com/creators/garrytan/gstack/plan-devex-review) — by garrytan
-  * [GitHub](https://github.com/garrytan/gstack/tree/main/plan-devex-review) ⭐ 143,143 | 🐛 42 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/garrytan/gstack/tree/main/plan-devex-review) ⭐ 143,253 | 🐛 50 | 🌐 TypeScript | 📅 2026-12-02
 
 * [plan-tune](https://skillsmp.com/creators/garrytan/gstack/plan-tune) — by garrytan
-  * [GitHub](https://github.com/garrytan/gstack/tree/main/plan-tune) ⭐ 143,143 | 🐛 42 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/garrytan/gstack/tree/main/plan-tune) ⭐ 143,253 | 🐛 50 | 🌐 TypeScript | 📅 2026-12-02
 
 * [openai-docs](https://skillsmp.com/creators/openai/codex/codex-rs-skills-src-assets-samples-openai-docs) — by openai
-  * [GitHub](https://github.com/openai/codex/tree/main/codex-rs/skills/src/assets/samples/openai-docs) ⭐ 136,958 | 🐛 29,106 | 🌐 Rust | 📅 2026-12-01
+  * [GitHub](https://github.com/openai/codex/tree/main/codex-rs/skills/src/assets/samples/openai-docs) ⭐ 137,107 | 🐛 29,260 | 🌐 Rust | 📅 2026-12-02
 
 * [design-taste-frontend](https://skillsmp.com/creators/leonxlnx/taste-skill/skills-taste-skill) — by Leonxlnx
-  * [GitHub](https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill) ⭐ 123,842 | 🐛 40 | 🌐 JavaScript | 📅 2026-11-26
+  * [GitHub](https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill) ⭐ 124,547 | 🐛 33 | 🌐 JavaScript | 📅 2026-11-26
 
 * [paperclip-create-plugin](https://skillsmp.com/creators/paperclipai/paperclip/agents-skills-paperclip-create-plugin) — by paperclipai
-  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-create-plugin) ⭐ 118,567 | 🐛 6,790 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-create-plugin) ⭐ 118,896 | 🐛 6,863 | 🌐 TypeScript | 📅 2026-12-02
 
 * [brandkit](https://skillsmp.com/creators/nexu-io/open-design/skills-brandkit) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-presenter-mode](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-presenter-mode-reveal) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-presenter-mode-reveal) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-presenter-mode-reveal) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-presenter-mode](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-html-ppt-presenter-mode-reveal) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/html-ppt-presenter-mode-reveal) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/html-ppt-presenter-mode-reveal) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [ve-terminal-mono](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-ve-terminal-mono) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/ve-terminal-mono) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/ve-terminal-mono) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [imagegen-frontend-web](https://skillsmp.com/creators/nexu-io/open-design/skills-imagegen-frontend-web) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/imagegen-frontend-web) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/imagegen-frontend-web) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [webgl-pixel-reveal-gallery](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-webgl-pixel-reveal-gallery) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/webgl-pixel-reveal-gallery) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/webgl-pixel-reveal-gallery) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 ### Technical Writing & Documentation
 
 * [technical-documentation](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-technical-documentation) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/technical-documentation) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/technical-documentation) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [receiving-code-review](https://skillsmp.com/creators/obra/superpowers/skills-receiving-code-review) — by obra
-  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/receiving-code-review) ⭐ 331,165 | 🐛 378 | 🌐 Shell | 📅 2026-11-28
+  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/receiving-code-review) ⭐ 331,170 | 🐛 382 | 🌐 Shell | 📅 2026-11-28
 
 * [manim-video](https://skillsmp.com/creators/affaan-m/ecc/skills-manim-video) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/manim-video) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/manim-video) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [scientific-thinking-literature-review](https://skillsmp.com/creators/affaan-m/ecc/skills-scientific-thinking-literature-review) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/scientific-thinking-literature-review) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/scientific-thinking-literature-review) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [seo](https://skillsmp.com/creators/affaan-m/ecc/skills-seo) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/seo) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/seo) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [simple-english](https://skillsmp.com/creators/nousresearch/hermes-agent/optional-skills-creative-simple-english) — by NousResearch
-  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/simple-english) ⭐ 267,387 | 🐛 54,176 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/creative/simple-english) ⭐ 267,724 | 🐛 54,096 | 🌐 Python | 📅 2026-12-02
 
 * [doc-coauthoring](https://skillsmp.com/creators/anthropics/skills/skills-doc-coauthoring) — by anthropics
-  * [GitHub](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) ⭐ 202,979 | 🐛 1,602 | 🌐 Python | 📅 2026-11-16
+  * [GitHub](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) ⭐ 203,551 | 🐛 1,591 | 🌐 Python | 📅 2026-12-01
 
 * [insight-error-page](https://skillsmp.com/creators/vercel/next.js/agents-skills-insight-error-page) — by vercel
-  * [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/insight-error-page) ⭐ 143,873 | 🐛 4,152 | 🌐 JavaScript | 📅 2026-12-01
+  * [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/insight-error-page) ⭐ 143,917 | 🐛 4,159 | 🌐 JavaScript | 📅 2026-12-02
 
 * [write-guide](https://skillsmp.com/creators/vercel/next.js/agents-skills-write-guide) — by vercel
-  * [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/write-guide) ⭐ 143,873 | 🐛 4,152 | 🌐 JavaScript | 📅 2026-12-01
+  * [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/write-guide) ⭐ 143,917 | 🐛 4,159 | 🌐 JavaScript | 📅 2026-12-02
 
 * [caveman](https://skillsmp.com/creators/juliusbrussee/caveman/plugins-caveman-skills-caveman) — by JuliusBrussee
-  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/caveman) ⭐ 124,085 | 🐛 128 | 🌐 Go | 📅 2026-11-30
+  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/caveman) ⭐ 124,404 | 🐛 138 | 🌐 Go | 📅 2026-12-01
 
 * [caveman](https://skillsmp.com/creators/juliusbrussee/caveman/skills-caveman) — by JuliusBrussee
-  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/caveman) ⭐ 124,085 | 🐛 128 | 🌐 Go | 📅 2026-11-30
+  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/caveman) ⭐ 124,404 | 🐛 138 | 🌐 Go | 📅 2026-12-01
 
 * [megacave](https://skillsmp.com/creators/juliusbrussee/caveman/plugins-caveman-skills-megacave) — by JuliusBrussee
-  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/megacave) ⭐ 124,085 | 🐛 128 | 🌐 Go | 📅 2026-11-30
+  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/megacave) ⭐ 124,404 | 🐛 138 | 🌐 Go | 📅 2026-12-01
 
 * [megacave](https://skillsmp.com/creators/juliusbrussee/caveman/skills-megacave) — by JuliusBrussee
-  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/megacave) ⭐ 124,085 | 🐛 128 | 🌐 Go | 📅 2026-11-30
+  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/megacave) ⭐ 124,404 | 🐛 138 | 🌐 Go | 📅 2026-12-01
 
 * [what-the](https://skillsmp.com/creators/thedotmack/claude-mem/plugin-skills-what-the) — by thedotmack
-  * [GitHub](https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/what-the) ⭐ 121,013 | 🐛 105 | 🌐 TypeScript | 📅 2026-11-30
+  * [GitHub](https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/what-the) ⭐ 121,332 | 🐛 106 | 🌐 TypeScript | 📅 2026-12-02
 
 * [simplified-english](https://skillsmp.com/creators/paperclipai/paperclip/packages-skills-catalog-catalog-optional-content-simplified-english) — by paperclipai
-  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/content/simplified-english) ⭐ 118,567 | 🐛 6,790 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/content/simplified-english) ⭐ 118,896 | 🐛 6,863 | 🌐 TypeScript | 📅 2026-12-02
 
 * [replit-deck](https://skillsmp.com/creators/nexu-io/open-design/design-templates-replit-deck) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/replit-deck) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/replit-deck) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [replit-deck](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-replit-deck) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/replit-deck) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/replit-deck) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [critique](https://skillsmp.com/creators/google-gemini/gemini-cli/tools-gemini-cli-bot-gemini-skills-critique) — by google-gemini
-  * [GitHub](https://github.com/google-gemini/gemini-cli/tree/main/tools/gemini-cli-bot/.gemini/skills/critique) ⭐ 109,476 | 🐛 780 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/google-gemini/gemini-cli/tree/main/tools/gemini-cli-bot/.gemini/skills/critique) ⭐ 109,519 | 🐛 790 | 🌐 TypeScript | 📅 2026-12-02
 
 * [adev-writing-guide](https://skillsmp.com/creators/angular/angular/agent-skills-adev-writing-guide) — by angular
-  * [GitHub](https://github.com/angular/angular/tree/main/.agent/skills/adev-writing-guide) ⭐ 101,645 | 🐛 987 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/angular/angular/tree/main/.agent/skills/adev-writing-guide) ⭐ 101,701 | 🐛 981 | 🌐 TypeScript | 📅 2026-12-02
 
 * [research-stocks](https://skillsmp.com/creators/koala73/worldmonitor/public-well-known-agent-skills-research-stocks) — by koala73
-  * [GitHub](https://github.com/koala73/worldmonitor/tree/main/public/.well-known/agent-skills/research-stocks) ⭐ 91,382 | 🐛 330 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/koala73/worldmonitor/tree/main/public/.well-known/agent-skills/research-stocks) ⭐ 91,414 | 🐛 325 | 🌐 TypeScript | 📅 2026-12-02
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [docs-governance](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-docs-governance) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/docs-governance) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/docs-governance) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [docs-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-docs-governance) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/docs-governance) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/docs-governance) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [living-docs-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-living-docs-governance) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/living-docs-governance) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/living-docs-governance) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [customs-trade-compliance](https://skillsmp.com/creators/affaan-m/ecc/skills-customs-trade-compliance) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/customs-trade-compliance) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/customs-trade-compliance) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [change-impact](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-change-impact) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [module-governance](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-module-governance) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/module-governance) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/module-governance) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [change-impact](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-change-impact) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [module-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-module-governance) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/module-governance) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/module-governance) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [dsh-doc-writing](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-doc-writing) — by deepseek-ai
-  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-doc-writing) ⭐ 289,489 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-doc-writing) ⭐ 290,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
 
 * [dsh-prose-standard](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-prose-standard) — by deepseek-ai
-  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-prose-standard) ⭐ 289,489 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-prose-standard) ⭐ 290,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
 
 * [credential-recipe-research](https://skillsmp.com/creators/n8n-io/n8n/packages-n8n-instance-ai-skills-credential-recipe-research) — by n8n-io
-  * [GitHub](https://github.com/n8n-io/n8n/tree/master/packages/%40n8n/instance-ai/skills/credential-recipe-research) ⭐ 212,688 | 🐛 1,357 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/n8n-io/n8n/tree/master/packages/%40n8n/instance-ai/skills/credential-recipe-research) ⭐ 212,858 | 🐛 1,318 | 🌐 TypeScript | 📅 2026-12-02
 
 * [academy-guide](https://skillsmp.com/creators/anthropics/skills/skills-academy-guide) — by anthropics
-  * [GitHub](https://github.com/anthropics/skills/tree/main/skills/academy-guide) ⭐ 202,979 | 🐛 1,602 | 🌐 Python | 📅 2026-11-16
+  * [GitHub](https://github.com/anthropics/skills/tree/main/skills/academy-guide) ⭐ 203,551 | 🐛 1,591 | 🌐 Python | 📅 2026-12-01
 
 * [otel](https://skillsmp.com/creators/microsoft/vscode/github-skills-otel) — by microsoft
-  * [GitHub](https://github.com/microsoft/vscode/tree/main/.github/skills/otel) ⭐ 195,940 | 🐛 21,942 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/microsoft/vscode/tree/main/.github/skills/otel) ⭐ 196,033 | 🐛 21,988 | 🌐 TypeScript | 📅 2026-12-02
 
 * [openai-whisper-api](https://skillsmp.com/creators/openclaw/openclaw/skills-openai-whisper-api) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper-api) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper-api) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [notion](https://skillsmp.com/creators/openclaw/openclaw/skills-notion) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/notion) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/notion) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [openai-whisper](https://skillsmp.com/creators/openclaw/openclaw/skills-openai-whisper) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [imsg](https://skillsmp.com/creators/openclaw/openclaw/extensions-imessage-skills-imsg) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/imessage/skills/imsg) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/imessage/skills/imsg) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [github](https://skillsmp.com/creators/openclaw/openclaw/extensions-oc-path-src-oc-path-tests-fixtures-real) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/oc-path/src/oc-path/tests/fixtures/real) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/oc-path/src/oc-path/tests/fixtures/real) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [github](https://skillsmp.com/creators/openclaw/openclaw/skills-github) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/github) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/github) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [oracle](https://skillsmp.com/creators/openclaw/openclaw/skills-oracle) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/oracle) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/oracle) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [trello](https://skillsmp.com/creators/openclaw/openclaw/skills-trello) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/trello) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/trello) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [xurl](https://skillsmp.com/creators/openclaw/openclaw/skills-xurl) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/xurl) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/xurl) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [research](https://skillsmp.com/creators/mattpocock/skills/skills-engineering-research) — by mattpocock
-  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/research) ⭐ 336,680 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
+  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/research) ⭐ 337,704 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
 
 * [api-design](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-api-design) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/api-design) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/api-design) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [api-design](https://skillsmp.com/creators/affaan-m/ecc/docs-es-skills-api-design) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/es/skills/api-design) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/es/skills/api-design) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [api-connector-builder](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-api-connector-builder) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/api-connector-builder) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/api-connector-builder) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 ### Content Creation & Marketing
 
 * [rea-analysis-optimization](https://skillsmp.com/creators/morluto/rea/agents-skills-rea-analysis-optimization) — by morluto
-  * [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/rea-analysis-optimization) ⭐ 485,336 | 🐛 1,121 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/rea-analysis-optimization) ⭐ 486,978 | 🐛 1,172 | 🌐 TypeScript | 📅 2026-12-02
 
 * [tavily](https://skillsmp.com/creators/openclaw/openclaw/extensions-tavily-skills-tavily) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/tavily/skills/tavily) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/tavily/skills/tavily) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [notion](https://skillsmp.com/creators/openclaw/openclaw/skills-notion) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/notion) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/notion) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [telegram-e2e-userbot](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-telegram-e2e-userbot) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/telegram-e2e-userbot) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/telegram-e2e-userbot) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [taskflow](https://skillsmp.com/creators/openclaw/openclaw/skills-taskflow) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/taskflow) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/taskflow) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [living-docs-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-living-docs-governance) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/living-docs-governance) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/living-docs-governance) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [content-engine](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-content-engine) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/content-engine) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/content-engine) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [content-engine](https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-content-engine) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/content-engine) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/content-engine) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [content-engine](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-content-engine) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/content-engine) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/content-engine) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [content-hash-cache-pattern](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-content-hash-cache-pattern) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/content-hash-cache-pattern) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/content-hash-cache-pattern) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [content-engine](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-content-engine) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/content-engine) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/content-engine) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [content-hash-cache-pattern](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-content-hash-cache-pattern) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/content-hash-cache-pattern) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/content-hash-cache-pattern) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [content-hash-cache-pattern](https://skillsmp.com/creators/affaan-m/ecc/kiro-skills-content-hash-cache-pattern) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.kiro/skills/content-hash-cache-pattern) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.kiro/skills/content-hash-cache-pattern) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [content-hash-cache-pattern](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-content-hash-cache-pattern) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/content-hash-cache-pattern) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/content-hash-cache-pattern) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [content-engine](https://skillsmp.com/creators/affaan-m/ecc/skills-content-engine) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/content-engine) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/content-engine) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [crosspost](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-crosspost) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/crosspost) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/crosspost) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [crosspost](https://skillsmp.com/creators/affaan-m/ecc/skills-crosspost) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/crosspost) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/crosspost) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [agent-security-hardening](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-agent-security-hardening) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-security-hardening) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-security-hardening) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [article-writing](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-article-writing) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/article-writing) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/article-writing) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [brand-voice](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-brand-voice) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/brand-voice) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/brand-voice) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [article-writing](https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-article-writing) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/article-writing) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/article-writing) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [article-writing](https://skillsmp.com/creators/affaan-m/ecc/skills-article-writing) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/article-writing) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/article-writing) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [chrome-release-cls](https://skillsmp.com/creators/electron/electron/claude-skills-chrome-release-cls) — by electron
-  * [GitHub](https://github.com/electron/electron/tree/main/.claude/skills/chrome-release-cls) ⭐ 124,227 | 🐛 820 | 🌐 C++ | 📅 2026-12-01
+  * [GitHub](https://github.com/electron/electron/tree/main/.claude/skills/chrome-release-cls) ⭐ 124,267 | 🐛 818 | 🌐 C++ | 📅 2026-12-02
 
 * [chrome-release-verify](https://skillsmp.com/creators/electron/electron/claude-skills-chrome-release-verify) — by electron
-  * [GitHub](https://github.com/electron/electron/tree/main/.claude/skills/chrome-release-verify) ⭐ 124,227 | 🐛 820 | 🌐 C++ | 📅 2026-12-01
+  * [GitHub](https://github.com/electron/electron/tree/main/.claude/skills/chrome-release-verify) ⭐ 124,267 | 🐛 818 | 🌐 C++ | 📅 2026-12-02
 
 * [release-announcement](https://skillsmp.com/creators/paperclipai/paperclip/packages-skills-catalog-catalog-optional-content-release-announcement) — by paperclipai
-  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/content/release-announcement) ⭐ 118,567 | 🐛 6,790 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/content/release-announcement) ⭐ 118,896 | 🐛 6,863 | 🌐 TypeScript | 📅 2026-12-02
 
 * [blog-post](https://skillsmp.com/creators/nexu-io/open-design/design-templates-blog-post) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/blog-post) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/blog-post) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [blog-post](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-blog-post) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/blog-post) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/blog-post) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [od-contribute](https://skillsmp.com/creators/nexu-io/open-design/claude-skills-od-contribute) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/.claude/skills/od-contribute) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/.claude/skills/od-contribute) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [website-to-video](https://skillsmp.com/creators/openmontageinc/openmontage/agents-skills-website-to-video) — by OpenMontageInc
-  * [GitHub](https://github.com/OpenMontageInc/OpenMontage/tree/main/.agents/skills/website-to-video) ⭐ 84,741 | 🐛 369 | 🌐 Python | 📅 2026-11-16
+  * [GitHub](https://github.com/OpenMontageInc/OpenMontage/tree/main/.agents/skills/website-to-video) ⭐ 85,063 | 🐛 371 | 🌐 Python | 📅 2026-12-01
 
 * [editorial-policy](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-editorial-policy) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/editorial-policy) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/editorial-policy) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [share-buttons](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-share-buttons) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/share-buttons) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/share-buttons) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [slug-keywords](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-slug-keywords) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/slug-keywords) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/slug-keywords) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [content-dates](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-content-dates) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/content-dates) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/content-dates) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [pagination](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-pagination) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/pagination) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/pagination) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [faq](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-faq) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/faq) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/faq) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [word-count](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-word-count) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/word-count) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/word-count) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [h1](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-h1) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/h1) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/h1) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [quality](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-quality) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/quality) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/quality) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [reading-level](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-reading-level) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/reading-level) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/reading-level) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [internal-comms](https://skillsmp.com/creators/anthropics/skills/skills-internal-comms) — by anthropics
-  * [GitHub](https://github.com/anthropics/skills/tree/main/skills/internal-comms) ⭐ 202,979 | 🐛 1,602 | 🌐 Python | 📅 2026-11-16
+  * [GitHub](https://github.com/anthropics/skills/tree/main/skills/internal-comms) ⭐ 203,551 | 🐛 1,591 | 🌐 Python | 📅 2026-12-01
 
 * [email-marketing](https://skillsmp.com/creators/nexu-io/open-design/design-templates-email-marketing) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/email-marketing) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/email-marketing) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [email-marketing](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-email-marketing) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/email-marketing) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/email-marketing) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [newsletter-generation](https://skillsmp.com/creators/bytedance/deer-flow/skills-public-newsletter-generation) — by bytedance
-  * [GitHub](https://github.com/bytedance/deer-flow/tree/main/skills/public/newsletter-generation) ⭐ 86,031 | 🐛 984 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/bytedance/deer-flow/tree/main/skills/public/newsletter-generation) ⭐ 86,068 | 🐛 987 | 🌐 Python | 📅 2026-12-02
 
 * [interstitials](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-interstitials) — by thedaviddias
-  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/interstitials) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/interstitials) ⭐ 74,913 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
 
 * [influencer-marketing](https://skillsmp.com/creators/coreyhaines31/marketingskills/skills-influencer-marketing) — by coreyhaines31
-  * [GitHub](https://github.com/coreyhaines31/marketingskills/tree/main/skills/influencer-marketing) ⭐ 63,681 | 🐛 101 | 🌐 JavaScript | 📅 2026-11-26
+  * [GitHub](https://github.com/coreyhaines31/marketingskills/tree/main/skills/influencer-marketing) ⭐ 63,971 | 🐛 99 | 🌐 JavaScript | 📅 2026-12-01
 
 * [react-email](https://skillsmp.com/creators/novuhq/novu/agents-skills-react-email) — by novuhq
-  * [GitHub](https://github.com/novuhq/novu/tree/next/.agents/skills/react-email) ⭐ 40,444 | 🐛 101 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/novuhq/novu/tree/next/.agents/skills/react-email) ⭐ 40,458 | 🐛 95 | 🌐 TypeScript | 📅 2026-12-02
 
 * [content-creation](https://skillsmp.com/creators/anthropics/knowledge-work-plugins/marketing-skills-content-creation) — by anthropics
-  * [GitHub](https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/content-creation) ⭐ 37,447 | 🐛 177 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/content-creation) ⭐ 37,523 | 🐛 181 | 🌐 Python | 📅 2026-12-02
 
 * [draft-content](https://skillsmp.com/creators/anthropics/knowledge-work-plugins/marketing-skills-draft-content) — by anthropics
-  * [GitHub](https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content) ⭐ 37,447 | 🐛 177 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content) ⭐ 37,523 | 🐛 181 | 🌐 Python | 📅 2026-12-02
 
 * [testing-for-email-header-injection](https://skillsmp.com/creators/mukul975/anthropic-cybersecurity-skills/skills-testing-for-email-header-injection) — by mukul975
-  * [GitHub](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/testing-for-email-header-injection) ⭐ 36,996 | 🐛 78 | 🌐 Python | 📅 2026-08-31
+  * [GitHub](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/testing-for-email-header-injection) ⭐ 37,048 | 🐛 78 | 🌐 Python | 📅 2026-08-31
 
 * [internal-comms-anthropic](https://skillsmp.com/creators/davila7/claude-code-templates/cli-tool-components-skills-enterprise-communication-internal-comms-anthropic) — by davila7
-  * [GitHub](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/enterprise-communication/internal-comms-anthropic) ⭐ 34,582 | 🐛 615 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/enterprise-communication/internal-comms-anthropic) ⭐ 34,694 | 🐛 629 | 🌐 Python | 📅 2026-12-02
 
 * [internal-comms-community](https://skillsmp.com/creators/davila7/claude-code-templates/cli-tool-components-skills-enterprise-communication-internal-comms-community) — by davila7
-  * [GitHub](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/enterprise-communication/internal-comms-community) ⭐ 34,582 | 🐛 615 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/enterprise-communication/internal-comms-community) ⭐ 34,694 | 🐛 629 | 🌐 Python | 📅 2026-12-02
 
 * [blog-ingest](https://skillsmp.com/creators/garrytan/gbrain/plugin-skills-blog-ingest) — by garrytan
-  * [GitHub](https://github.com/garrytan/gbrain/tree/master/plugin/skills/blog-ingest) ⭐ 33,779 | 🐛 381 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/garrytan/gbrain/tree/master/plugin/skills/blog-ingest) ⭐ 33,819 | 🐛 393 | 🌐 TypeScript | 📅 2026-12-02
 
 * [blog-ingest](https://skillsmp.com/creators/garrytan/gbrain/skills-blog-ingest) — by garrytan
-  * [GitHub](https://github.com/garrytan/gbrain/tree/master/skills/blog-ingest) ⭐ 33,779 | 🐛 381 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/garrytan/gbrain/tree/master/skills/blog-ingest) ⭐ 33,819 | 🐛 393 | 🌐 TypeScript | 📅 2026-12-02
 
 ### Speaking & Presentations
 
 * [openclaw-refactor-docs](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-openclaw-refactor-docs) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/openclaw-refactor-docs) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/openclaw-refactor-docs) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [frontend-slides](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-frontend-slides) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/frontend-slides) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/frontend-slides) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [frontend-slides](https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-frontend-slides) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/frontend-slides) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/frontend-slides) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [frontend-slides](https://skillsmp.com/creators/affaan-m/ecc/skills-frontend-slides) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/frontend-slides) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/frontend-slides) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [pptx](https://skillsmp.com/creators/anthropics/skills/skills-pptx) — by anthropics
-  * [GitHub](https://github.com/anthropics/skills/tree/main/skills/pptx) ⭐ 202,979 | 🐛 1,602 | 🌐 Python | 📅 2026-11-16
+  * [GitHub](https://github.com/anthropics/skills/tree/main/skills/pptx) ⭐ 203,551 | 🐛 1,591 | 🌐 Python | 📅 2026-12-01
 
 * [slides](https://skillsmp.com/creators/nextlevelbuilder/ui-ux-pro-max-skill/claude-skills-slides) — by nextlevelbuilder
-  * [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/slides) ⭐ 156,619 | 🐛 91 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/slides) ⭐ 157,419 | 🐛 91 | 🌐 Python | 📅 2026-12-02
 
 * [design](https://skillsmp.com/creators/nextlevelbuilder/ui-ux-pro-max-skill/claude-skills-design) — by nextlevelbuilder
-  * [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/design) ⭐ 156,619 | 🐛 91 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/design) ⭐ 157,419 | 🐛 91 | 🌐 Python | 📅 2026-12-02
 
 * [design-system](https://skillsmp.com/creators/nextlevelbuilder/ui-ux-pro-max-skill/claude-skills-design-system) — by nextlevelbuilder
-  * [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/design-system) ⭐ 156,619 | 🐛 91 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/design-system) ⭐ 157,419 | 🐛 91 | 🌐 Python | 📅 2026-12-02
 
 * [migration](https://skillsmp.com/creators/juliusbrussee/caveman/skills-migration) — by JuliusBrussee
-  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/migration) ⭐ 124,085 | 🐛 128 | 🌐 Go | 📅 2026-11-30
+  * [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/migration) ⭐ 124,404 | 🐛 138 | 🌐 Go | 📅 2026-12-01
 
 * [humanize-ppt](https://skillsmp.com/creators/nexu-io/open-design/plugins-community-humanize-ppt) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/community/humanize-ppt) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/community/humanize-ppt) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [clinical-case-report](https://skillsmp.com/creators/nexu-io/open-design/design-templates-clinical-case-report) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/clinical-case-report) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/clinical-case-report) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [clinical-case-report](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-clinical-case-report) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/clinical-case-report) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/clinical-case-report) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-retro-quarterly-review](https://skillsmp.com/creators/nexu-io/open-design/skills-html-ppt-retro-quarterly-review) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/html-ppt-retro-quarterly-review) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/html-ppt-retro-quarterly-review) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [slides](https://skillsmp.com/creators/nexu-io/open-design/skills-slides) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/slides) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/slides) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [swiss-creative-mode-template](https://skillsmp.com/creators/nexu-io/open-design/skills-swiss-creative-mode-template) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/swiss-creative-mode-template) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/swiss-creative-mode-template) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [frontend-slides](https://skillsmp.com/creators/nexu-io/open-design/skills-frontend-slides) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/frontend-slides) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/frontend-slides) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [pptx-generator](https://skillsmp.com/creators/nexu-io/open-design/skills-pptx-generator) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/pptx-generator) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/pptx-generator) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [after-hours-editorial-template](https://skillsmp.com/creators/nexu-io/open-design/skills-after-hours-editorial-template) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/after-hours-editorial-template) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/after-hours-editorial-template) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [marketing-psychology](https://skillsmp.com/creators/nexu-io/open-design/skills-marketing-psychology) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/marketing-psychology) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/marketing-psychology) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [brandkit](https://skillsmp.com/creators/nexu-io/open-design/skills-brandkit) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [data-scraper-agent](https://skillsmp.com/creators/affaan-m/ecc/skills-data-scraper-agent) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/data-scraper-agent) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/data-scraper-agent) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [hermes-imports](https://skillsmp.com/creators/affaan-m/ecc/skills-hermes-imports) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/hermes-imports) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/hermes-imports) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [opensource-pipeline](https://skillsmp.com/creators/affaan-m/ecc/skills-opensource-pipeline) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/opensource-pipeline) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/opensource-pipeline) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [project-flow-ops](https://skillsmp.com/creators/affaan-m/ecc/skills-project-flow-ops) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/project-flow-ops) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/project-flow-ops) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [research-ops](https://skillsmp.com/creators/affaan-m/ecc/skills-research-ops) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/research-ops) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/research-ops) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [change-impact](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-change-impact) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [opensource-pipeline](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-opensource-pipeline) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/opensource-pipeline) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/opensource-pipeline) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [opensource-pipeline](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-opensource-pipeline) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/opensource-pipeline) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/opensource-pipeline) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [change-impact](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-change-impact) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [osint-investigation](https://skillsmp.com/creators/affaan-m/ecc/skills-osint-investigation) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/osint-investigation) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/osint-investigation) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [osint-investigation](https://skillsmp.com/creators/nousresearch/hermes-agent/optional-skills-research-osint-investigation) — by NousResearch
-  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/osint-investigation) ⭐ 267,387 | 🐛 54,176 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/osint-investigation) ⭐ 267,724 | 🐛 54,096 | 🌐 Python | 📅 2026-12-02
 
 * [n8n-public-api](https://skillsmp.com/creators/n8n-io/n8n/agents-skills-public-api) — by n8n-io
-  * [GitHub](https://github.com/n8n-io/n8n/tree/master/.agents/skills/public-api) ⭐ 212,688 | 🐛 1,357 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/n8n-io/n8n/tree/master/.agents/skills/public-api) ⭐ 212,858 | 🐛 1,318 | 🌐 TypeScript | 📅 2026-12-02
 
 * [scope-creep-detector](https://skillsmp.com/creators/shubhamsaboo/awesome-llm-apps/agent-skills-scope-creep-detector) — by Shubhamsaboo
-  * [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/scope-creep-detector) ⭐ 146,461 | 🐛 24 | 🌐 Python | 📅 2026-11-29
+  * [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/scope-creep-detector) ⭐ 146,593 | 🐛 49 | 🌐 Python | 📅 2026-12-02
 
 * [api-and-interface-design](https://skillsmp.com/creators/addyosmani/agent-skills/skills-api-and-interface-design) — by addyosmani
-  * [GitHub](https://github.com/addyosmani/agent-skills/tree/main/skills/api-and-interface-design) ⭐ 121,708 | 🐛 124 | 🌐 JavaScript | 📅 2026-11-24
+  * [GitHub](https://github.com/addyosmani/agent-skills/tree/main/skills/api-and-interface-design) ⭐ 122,021 | 🐛 131 | 🌐 JavaScript | 📅 2026-11-24
 
 * [documentation-and-adrs](https://skillsmp.com/creators/addyosmani/agent-skills/skills-documentation-and-adrs) — by addyosmani
-  * [GitHub](https://github.com/addyosmani/agent-skills/tree/main/skills/documentation-and-adrs) ⭐ 121,708 | 🐛 124 | 🌐 JavaScript | 📅 2026-11-24
+  * [GitHub](https://github.com/addyosmani/agent-skills/tree/main/skills/documentation-and-adrs) ⭐ 122,021 | 🐛 131 | 🌐 JavaScript | 📅 2026-11-24
 
 * [pm-the-docs](https://skillsmp.com/creators/supabase/supabase/agents-skills-pm-the-docs) — by supabase
-  * [GitHub](https://github.com/supabase/supabase/tree/master/.agents/skills/pm-the-docs) ⭐ 115,696 | 🐛 1,362 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/supabase/supabase/tree/master/.agents/skills/pm-the-docs) ⭐ 115,764 | 🐛 1,353 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-zhangzara-peoples-platform](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-zhangzara-peoples-platform) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-zhangzara-peoples-platform) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-zhangzara-peoples-platform) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-zhangzara-peoples-platform](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-html-ppt-zhangzara-peoples-platform) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/html-ppt-zhangzara-peoples-platform) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/html-ppt-zhangzara-peoples-platform) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [x-research](https://skillsmp.com/creators/nexu-io/open-design/design-templates-x-research) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/x-research) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/x-research) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [x-research](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-x-research) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/x-research) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/x-research) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [continuous-learning-v2](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-tw-skills-continuous-learning-v2) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-TW/skills/continuous-learning-v2) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-TW/skills/continuous-learning-v2) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [continuous-learning-v2](https://skillsmp.com/creators/affaan-m/ecc/skills-continuous-learning-v2) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/continuous-learning-v2) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/continuous-learning-v2) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [regex-vs-llm-structured-text](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-regex-vs-llm-structured-text) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/regex-vs-llm-structured-text) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/regex-vs-llm-structured-text) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [deep-research](https://skillsmp.com/creators/affaan-m/ecc/skills-deep-research) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/deep-research) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/deep-research) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [recursive-decision-ledger](https://skillsmp.com/creators/affaan-m/ecc/skills-recursive-decision-ledger) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/recursive-decision-ledger) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/recursive-decision-ledger) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [santa-method](https://skillsmp.com/creators/affaan-m/ecc/skills-santa-method) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/santa-method) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/santa-method) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [sandbox-bench](https://skillsmp.com/creators/vercel/next.js/agents-skills-sandbox-bench) — by vercel
-  * [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/sandbox-bench) ⭐ 143,873 | 🐛 4,152 | 🌐 JavaScript | 📅 2026-12-01
+  * [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/sandbox-bench) ⭐ 143,917 | 🐛 4,159 | 🌐 JavaScript | 📅 2026-12-02
 
 * [interview-me](https://skillsmp.com/creators/addyosmani/agent-skills/skills-interview-me) — by addyosmani
-  * [GitHub](https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me) ⭐ 121,708 | 🐛 124 | 🌐 JavaScript | 📅 2026-11-24
+  * [GitHub](https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me) ⭐ 122,021 | 🐛 131 | 🌐 JavaScript | 📅 2026-11-24
 
 * [build-test](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-atoms-build-test) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/atoms/build-test) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/atoms/build-test) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [research-decision-room](https://skillsmp.com/creators/nexu-io/open-design/skills-research-decision-room) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/research-decision-room) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/research-decision-room) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [harness-genome](https://skillsmp.com/creators/ruvnet/ruflo/plugins-ruflo-metaharness-skills-harness-genome) — by ruvnet
-  * [GitHub](https://github.com/ruvnet/ruflo/tree/main/plugins/ruflo-metaharness/skills/harness-genome) ⭐ 82,723 | 🐛 588 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/ruvnet/ruflo/tree/main/plugins/ruflo-metaharness/skills/harness-genome) ⭐ 82,774 | 🐛 591 | 🌐 TypeScript | 📅 2026-12-02
 
 * [trader-train](https://skillsmp.com/creators/ruvnet/ruflo/plugins-ruflo-neural-trader-skills-trader-train) — by ruvnet
-  * [GitHub](https://github.com/ruvnet/ruflo/tree/main/plugins/ruflo-neural-trader/skills/trader-train) ⭐ 82,723 | 🐛 588 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/ruvnet/ruflo/tree/main/plugins/ruflo-neural-trader/skills/trader-train) ⭐ 82,774 | 🐛 591 | 🌐 TypeScript | 📅 2026-12-02
 
 * [code-review](https://skillsmp.com/creators/asgeirtj/system_prompts_leaks/anthropic-claude-code-skills-code-review) — by asgeirtj
-  * [GitHub](https://github.com/asgeirtj/system_prompts_leaks/tree/main/Anthropic/claude-code/skills/code-review) ⭐ 73,848 | 🐛 27 | 🌐 Python | 📅 2026-11-29
+  * [GitHub](https://github.com/asgeirtj/system_prompts_leaks/tree/main/Anthropic/claude-code/skills/code-review) ⭐ 73,960 | 🐛 28 | 🌐 Python | 📅 2026-11-29
 
 * [events](https://skillsmp.com/creators/coreyhaines31/marketingskills/skills-events) — by coreyhaines31
-  * [GitHub](https://github.com/coreyhaines31/marketingskills/tree/main/skills/events) ⭐ 63,681 | 🐛 101 | 🌐 JavaScript | 📅 2026-11-26
+  * [GitHub](https://github.com/coreyhaines31/marketingskills/tree/main/skills/events) ⭐ 63,971 | 🐛 99 | 🌐 JavaScript | 📅 2026-12-01
 
 * [academic-paper](https://skillsmp.com/creators/imbad0202/academic-research-skills/academic-paper) — by Imbad0202
-  * [GitHub](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-paper) ⭐ 59,201 | 🐛 59 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-paper) ⭐ 59,399 | 🐛 56 | 🌐 Python | 📅 2026-12-02
 
 * [scientific-slides](https://skillsmp.com/creators/k-dense-ai/scientific-agent-skills/skills-scientific-slides) — by K-Dense-AI
-  * [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-slides) ⭐ 59,130 | 🐛 103 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-slides) ⭐ 59,305 | 🐛 104 | 🌐 Python | 📅 2026-11-30
 
 * [venue-templates](https://skillsmp.com/creators/k-dense-ai/scientific-agent-skills/skills-venue-templates) — by K-Dense-AI
-  * [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/venue-templates) ⭐ 59,130 | 🐛 103 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/venue-templates) ⭐ 59,305 | 🐛 104 | 🌐 Python | 📅 2026-11-30
 
 * [latex-posters](https://skillsmp.com/creators/k-dense-ai/scientific-agent-skills/skills-latex-posters) — by K-Dense-AI
-  * [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/latex-posters) ⭐ 59,130 | 🐛 103 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/latex-posters) ⭐ 59,305 | 🐛 104 | 🌐 Python | 📅 2026-11-30
 
 ### Community Building
 
 * [n8n-community-pr-readiness-check](https://skillsmp.com/creators/n8n-io/n8n/agents-skills-community-pr-readiness-check) — by n8n-io
-  * [GitHub](https://github.com/n8n-io/n8n/tree/master/.agents/skills/community-pr-readiness-check) ⭐ 212,688 | 🐛 1,357 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/n8n-io/n8n/tree/master/.agents/skills/community-pr-readiness-check) ⭐ 212,858 | 🐛 1,318 | 🌐 TypeScript | 📅 2026-12-02
 
 * [n8n-create-community-node-lint-rule](https://skillsmp.com/creators/n8n-io/n8n/agents-skills-create-community-node-lint-rule) — by n8n-io
-  * [GitHub](https://github.com/n8n-io/n8n/tree/master/.agents/skills/create-community-node-lint-rule) ⭐ 212,688 | 🐛 1,357 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/n8n-io/n8n/tree/master/.agents/skills/create-community-node-lint-rule) ⭐ 212,858 | 🐛 1,318 | 🌐 TypeScript | 📅 2026-12-02
 
 * [graphify](https://skillsmp.com/creators/graphify-labs/graphify/graphify) — by Graphify-Labs
-  * [GitHub](https://github.com/Graphify-Labs/graphify/tree/v8/graphify) ⭐ 155,614 | 🐛 1,780 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/Graphify-Labs/graphify/tree/v8/graphify) ⭐ 156,182 | 🐛 1,770 | 🌐 Python | 📅 2026-12-02
 
 * [add-community-extension](https://skillsmp.com/creators/github/spec-kit/github-skills-add-community-extension) — by github
-  * [GitHub](https://github.com/github/spec-kit/tree/main/.github/skills/add-community-extension) ⭐ 153,224 | 🐛 283 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/github/spec-kit/tree/main/.github/skills/add-community-extension) ⭐ 153,456 | 🐛 249 | 🌐 Python | 📅 2026-12-02
 
 * [community-sweep](https://skillsmp.com/creators/thedotmack/claude-mem/claude-skills-community-sweep) — by thedotmack
-  * [GitHub](https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep) ⭐ 121,013 | 🐛 105 | 🌐 TypeScript | 📅 2026-11-30
+  * [GitHub](https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep) ⭐ 121,332 | 🐛 106 | 🌐 TypeScript | 📅 2026-12-02
 
 * [pr-gardening](https://skillsmp.com/creators/paperclipai/paperclip/agents-skills-pr-gardening) — by paperclipai
-  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/pr-gardening) ⭐ 118,567 | 🐛 6,790 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/pr-gardening) ⭐ 118,896 | 🐛 6,863 | 🌐 TypeScript | 📅 2026-12-02
 
 * [community-import-smoke-test](https://skillsmp.com/creators/nexu-io/open-design/plugins-community-import-smoke-test) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/community/import-smoke-test) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/community/import-smoke-test) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [community-registry-starter](https://skillsmp.com/creators/nexu-io/open-design/plugins-community-registry-starter) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/community/registry-starter) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/community/registry-starter) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [od-share-to-community](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-scenarios-od-share-to-community) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/scenarios/od-share-to-community) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/scenarios/od-share-to-community) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [last30days](https://skillsmp.com/creators/nexu-io/open-design/design-templates-last30days) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/last30days) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/last30days) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [last30days](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-last30days) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/last30days) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/last30days) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-zhangzara-coral](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-zhangzara-coral) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-zhangzara-coral) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-zhangzara-coral) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-zhangzara-coral](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-html-ppt-zhangzara-coral) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/html-ppt-zhangzara-coral) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/html-ppt-zhangzara-coral) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [huashu-annual-letter](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-huashu-annual-letter) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/huashu-annual-letter) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/huashu-annual-letter) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [dating-web](https://skillsmp.com/creators/nexu-io/open-design/design-templates-dating-web) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/dating-web) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/dating-web) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [dating-web](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-dating-web) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/dating-web) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/dating-web) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [od-plugin-contribute-open-design](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-od-plugin-contribute-open-design) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/od-plugin-contribute-open-design) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/od-plugin-contribute-open-design) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-presenter-mode](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-presenter-mode-reveal) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-presenter-mode-reveal) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-presenter-mode-reveal) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-tech-sharing](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-tech-sharing) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-tech-sharing) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-tech-sharing) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-xhs-pastel-card](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-xhs-pastel-card) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-xhs-pastel-card) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-xhs-pastel-card) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [discord-user-post](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-discord-user-post) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/discord-user-post) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/discord-user-post) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [discord](https://skillsmp.com/creators/openclaw/openclaw/extensions-discord-skills-discord) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/discord/skills/discord) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/discord/skills/discord) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [discord-clawd](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-discord-clawd) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/discord-clawd) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/discord-clawd) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [parallels-discord-roundtrip](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-parallels-discord-roundtrip) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/parallels-discord-roundtrip) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/parallels-discord-roundtrip) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [discrawl](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-discrawl) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/discrawl) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/discrawl) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [release-openclaw-announcement](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-release-openclaw-announcement) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/release-openclaw-announcement) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/release-openclaw-announcement) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [social-publisher](https://skillsmp.com/creators/affaan-m/ecc/skills-social-publisher) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/social-publisher) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/social-publisher) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [release-changelog-discord-message](https://skillsmp.com/creators/paperclipai/paperclip/agents-skills-release-changelog-discord-message) — by paperclipai
-  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/release-changelog-discord-message) ⭐ 118,567 | 🐛 6,790 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/release-changelog-discord-message) ⭐ 118,896 | 🐛 6,863 | 🌐 TypeScript | 📅 2026-12-02
 
 * [agent-testing-bot](https://skillsmp.com/creators/lobehub/lobehub/agents-skills-agent-testing-bot) — by lobehub
-  * [GitHub](https://github.com/lobehub/lobehub/tree/canary/.agents/skills/agent-testing-bot) ⭐ 86,317 | 🐛 1,356 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/lobehub/lobehub/tree/canary/.agents/skills/agent-testing-bot) ⭐ 86,369 | 🐛 1,373 | 🌐 TypeScript | 📅 2026-12-02
 
 * [community-marketing](https://skillsmp.com/creators/coreyhaines31/marketingskills/skills-community-marketing) — by coreyhaines31
-  * [GitHub](https://github.com/coreyhaines31/marketingskills/tree/main/skills/community-marketing) ⭐ 63,681 | 🐛 101 | 🌐 JavaScript | 📅 2026-11-26
+  * [GitHub](https://github.com/coreyhaines31/marketingskills/tree/main/skills/community-marketing) ⭐ 63,971 | 🐛 99 | 🌐 JavaScript | 📅 2026-12-01
 
 * [electron](https://skillsmp.com/creators/vercel-labs/agent-browser/skill-data-electron) — by vercel-labs
-  * [GitHub](https://github.com/vercel-labs/agent-browser/tree/main/skill-data/electron) ⭐ 54,881 | 🐛 515 | 🌐 Rust | 📅 2026-12-01
+  * [GitHub](https://github.com/vercel-labs/agent-browser/tree/main/skill-data/electron) ⭐ 55,113 | 🐛 517 | 🌐 Rust | 📅 2026-12-02
 
 * [agent-browser](https://skillsmp.com/creators/vercel-labs/agent-browser/skills-agent-browser) — by vercel-labs
-  * [GitHub](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) ⭐ 54,881 | 🐛 515 | 🌐 Rust | 📅 2026-12-01
+  * [GitHub](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) ⭐ 55,113 | 🐛 517 | 🌐 Rust | 📅 2026-12-02
 
 * [agent-browser](https://skillsmp.com/creators/moeru-ai/airi/agents-skills-agent-browser) — by moeru-ai
-  * [GitHub](https://github.com/moeru-ai/airi/tree/main/.agents/skills/agent-browser) ⭐ 51,927 | 🐛 309 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/moeru-ai/airi/tree/main/.agents/skills/agent-browser) ⭐ 52,015 | 🐛 308 | 🌐 TypeScript | 📅 2026-12-02
 
 * [dotcom-release-marketing](https://skillsmp.com/creators/tldraw/tldraw/skills-dotcom-release-marketing) — by tldraw
-  * [GitHub](https://github.com/tldraw/tldraw/tree/main/skills/dotcom-release-marketing) ⭐ 51,684 | 🐛 610 | 🌐 TypeScript | 📅 2026-11-30
+  * [GitHub](https://github.com/tldraw/tldraw/tree/main/skills/dotcom-release-marketing) ⭐ 51,703 | 🐛 615 | 🌐 TypeScript | 📅 2026-12-02
 
 * [dotcom-release-clips](https://skillsmp.com/creators/tldraw/tldraw/skills-dotcom-release-clips) — by tldraw
-  * [GitHub](https://github.com/tldraw/tldraw/tree/main/skills/dotcom-release-clips) ⭐ 51,684 | 🐛 610 | 🌐 TypeScript | 📅 2026-11-30
+  * [GitHub](https://github.com/tldraw/tldraw/tree/main/skills/dotcom-release-clips) ⭐ 51,703 | 🐛 615 | 🌐 TypeScript | 📅 2026-12-02
 
 * [configure](https://skillsmp.com/creators/anthropics/claude-plugins-official/external-plugins-discord-skills-configure) — by anthropics
-  * [GitHub](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/configure) ⭐ 48,836 | 🐛 1,351 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/configure) ⭐ 48,972 | 🐛 1,350 | 🌐 Python | 📅 2026-12-02
 
 * [access](https://skillsmp.com/creators/anthropics/claude-plugins-official/external-plugins-discord-skills-access) — by anthropics
-  * [GitHub](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/access) ⭐ 48,836 | 🐛 1,351 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/access) ⭐ 48,972 | 🐛 1,350 | 🌐 Python | 📅 2026-12-02
 
 * [omarchy-contribute](https://skillsmp.com/creators/omacom/omarchy/default-agents-skills-omarchy-contribute) — by omacom
-  * [GitHub](https://github.com/omacom/omarchy/tree/quattro/default/agents/skills/omarchy-contribute) ⭐ 47,879 | 🐛 7,372 | 🌐 Shell | 📅 2026-12-01
+  * [GitHub](https://github.com/omacom/omarchy/tree/quattro/default/agents/skills/omarchy-contribute) ⭐ 47,977 | 🐛 7,452 | 🌐 Shell | 📅 2026-12-02
 
 ### Code Review & Developer Tools
 
 * [reverse-engineer-anything](https://skillsmp.com/creators/morluto/rea/agents-skills-reverse-engineer-anything) — by morluto
-  * [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) ⭐ 485,336 | 🐛 1,121 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) ⭐ 486,978 | 🐛 1,172 | 🌐 TypeScript | 📅 2026-12-02
 
 * [autoreview](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-autoreview) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/autoreview) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/autoreview) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [acp-router](https://skillsmp.com/creators/openclaw/openclaw/extensions-acpx-skills-acp-router) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/acpx/skills/acp-router) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/acpx/skills/acp-router) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [coding-agent](https://skillsmp.com/creators/openclaw/openclaw/skills-coding-agent) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/coding-agent) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/coding-agent) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [update-team-server](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-update-team-server) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/update-team-server) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/update-team-server) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [openclaw-debugging](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-openclaw-debugging) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/openclaw-debugging) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/openclaw-debugging) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [node-connect](https://skillsmp.com/creators/openclaw/openclaw/skills-node-connect) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/node-connect) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/node-connect) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [code-review](https://skillsmp.com/creators/mattpocock/skills/skills-engineering-code-review) — by mattpocock
-  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review) ⭐ 336,680 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
+  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review) ⭐ 337,704 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
 
 * [git-guardrails-claude-code](https://skillsmp.com/creators/mattpocock/skills/skills-misc-git-guardrails-claude-code) — by mattpocock
-  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/misc/git-guardrails-claude-code) ⭐ 336,680 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
+  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/misc/git-guardrails-claude-code) ⭐ 337,704 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
 
 * [implement-spec](https://skillsmp.com/creators/mattpocock/skills/skills-engineering-implement-spec) — by mattpocock
-  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec) ⭐ 336,680 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
+  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec) ⭐ 337,704 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
 
 * [codebase-design](https://skillsmp.com/creators/mattpocock/skills/skills-engineering-codebase-design) — by mattpocock
-  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design) ⭐ 336,680 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
+  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design) ⭐ 337,704 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
 
 * [receiving-code-review](https://skillsmp.com/creators/obra/superpowers/skills-receiving-code-review) — by obra
-  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/receiving-code-review) ⭐ 331,165 | 🐛 378 | 🌐 Shell | 📅 2026-11-28
+  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/receiving-code-review) ⭐ 331,170 | 🐛 382 | 🌐 Shell | 📅 2026-11-28
 
 * [requesting-code-review](https://skillsmp.com/creators/obra/superpowers/skills-requesting-code-review) — by obra
-  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/requesting-code-review) ⭐ 331,165 | 🐛 378 | 🌐 Shell | 📅 2026-11-28
+  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/requesting-code-review) ⭐ 331,170 | 🐛 382 | 🌐 Shell | 📅 2026-11-28
 
 * [test-driven-development](https://skillsmp.com/creators/obra/superpowers/skills-test-driven-development) — by obra
-  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) ⭐ 331,165 | 🐛 378 | 🌐 Shell | 📅 2026-11-28
+  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) ⭐ 331,170 | 🐛 382 | 🌐 Shell | 📅 2026-11-28
 
 * [writing-plans](https://skillsmp.com/creators/obra/superpowers/skills-writing-plans) — by obra
-  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/writing-plans) ⭐ 331,165 | 🐛 378 | 🌐 Shell | 📅 2026-11-28
+  * [GitHub](https://github.com/obra/superpowers/tree/main/skills/writing-plans) ⭐ 331,170 | 🐛 382 | 🌐 Shell | 📅 2026-11-28
 
 * [flutter-dart-code-review](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-flutter-dart-code-review) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/flutter-dart-code-review) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/flutter-dart-code-review) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [flutter-dart-code-review](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-flutter-dart-code-review) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/flutter-dart-code-review) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/flutter-dart-code-review) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [flutter-dart-code-review](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-flutter-dart-code-review) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/flutter-dart-code-review) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/flutter-dart-code-review) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [issue-review](https://skillsmp.com/creators/affaan-m/ecc/skills-issue-review) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/issue-review) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/issue-review) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [frontend-a11y](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-frontend-a11y) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/frontend-a11y) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/frontend-a11y) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [plankton-code-quality](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-plankton-code-quality) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/plankton-code-quality) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/plankton-code-quality) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [plankton-code-quality](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-plankton-code-quality) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/plankton-code-quality) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/plankton-code-quality) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [plankton-code-quality](https://skillsmp.com/creators/affaan-m/ecc/skills-plankton-code-quality) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/plankton-code-quality) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/plankton-code-quality) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [codehealth-mcp](https://skillsmp.com/creators/affaan-m/ecc/skills-codehealth-mcp) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/codehealth-mcp) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/codehealth-mcp) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [coding-standards](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-coding-standards) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/coding-standards) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/coding-standards) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [scaffold-exercises](https://skillsmp.com/creators/mattpocock/skills/skills-misc-scaffold-exercises) — by mattpocock
-  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/misc/scaffold-exercises) ⭐ 336,680 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
+  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/misc/scaffold-exercises) ⭐ 337,704 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
 
 * [django-verification](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-django-verification) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/django-verification) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/django-verification) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [laravel-verification](https://skillsmp.com/creators/affaan-m/ecc/docs-tr-skills-laravel-verification) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/tr/skills/laravel-verification) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/tr/skills/laravel-verification) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [laravel-verification](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-laravel-verification) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/laravel-verification) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/laravel-verification) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [laravel-verification](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-laravel-verification) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/laravel-verification) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/laravel-verification) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [laravel-verification](https://skillsmp.com/creators/affaan-m/ecc/docs-es-skills-laravel-verification) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/es/skills/laravel-verification) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/es/skills/laravel-verification) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [django-verification](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-django-verification) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/django-verification) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/django-verification) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [project-flow-ops](https://skillsmp.com/creators/affaan-m/ecc/skills-project-flow-ops) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/project-flow-ops) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/project-flow-ops) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [diagnose-windows-sandbox-acl](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/packages-sandbox-sandbox-windows-acl-assets-diagnose-windows-sandbox-acl) — by deepseek-ai
-  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/sandbox/sandbox-windows-acl/assets/diagnose-windows-sandbox-acl) ⭐ 289,489 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/sandbox/sandbox-windows-acl/assets/diagnose-windows-sandbox-acl) ⭐ 290,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
 
 * [property-listings](https://skillsmp.com/creators/nousresearch/hermes-agent/optional-skills-productivity-property-listings) — by NousResearch
-  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/property-listings) ⭐ 267,387 | 🐛 54,176 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/productivity/property-listings) ⭐ 267,724 | 🐛 54,096 | 🌐 Python | 📅 2026-12-02
 
 * [product-price-monitor](https://skillsmp.com/creators/nousresearch/hermes-agent/skills-productivity-product-price-monitor) — by NousResearch
-  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/skills/productivity/product-price-monitor) ⭐ 267,387 | 🐛 54,176 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/skills/productivity/product-price-monitor) ⭐ 267,724 | 🐛 54,096 | 🌐 Python | 📅 2026-12-02
 
 * [next-rspack](https://skillsmp.com/creators/vercel/next.js/agents-skills-next-rspack) — by vercel
-  * [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/next-rspack) ⭐ 143,873 | 🐛 4,152 | 🌐 JavaScript | 📅 2026-12-01
+  * [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/next-rspack) ⭐ 143,917 | 🐛 4,159 | 🌐 JavaScript | 📅 2026-12-02
 
 * [awesome-mac-maintainer](https://skillsmp.com/creators/jaywcjlove/awesome-mac/codex-skills-awesome-mac-maintainer) — by jaywcjlove
-  * [GitHub](https://github.com/jaywcjlove/awesome-mac/tree/master/.codex/skills/awesome-mac-maintainer) ⭐ 119,966 | 🐛 2,571 | 🌐 Swift | 📅 2026-12-01
+  * [GitHub](https://github.com/jaywcjlove/awesome-mac/tree/master/.codex/skills/awesome-mac-maintainer) ⭐ 120,071 | 🐛 2,615 | 🌐 Swift | 📅 2026-12-02
 
 * [ui-before-after](https://skillsmp.com/creators/stirling-tools/stirling-pdf/claude-skills-ui-before-after) — by Stirling-Tools
-  * [GitHub](https://github.com/Stirling-Tools/Stirling-PDF/tree/main/.claude/skills/ui-before-after) ⭐ 97,828 | 🐛 479 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/Stirling-Tools/Stirling-PDF/tree/main/.claude/skills/ui-before-after) ⭐ 97,918 | 🐛 484 | 🌐 TypeScript | 📅 2026-12-02
 
 * [issue-triage](https://skillsmp.com/creators/modelcontextprotocol/servers/claude-skills-issue-triage) — by modelcontextprotocol
-  * [GitHub](https://github.com/modelcontextprotocol/servers/tree/main/.claude/skills/issue-triage) ⭐ 92,411 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30
+  * [GitHub](https://github.com/modelcontextprotocol/servers/tree/main/.claude/skills/issue-triage) ⭐ 92,449 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-30
 
 * [fix-linting-types-on-pr](https://skillsmp.com/creators/storybookjs/storybook/agents-skills-fix-linting-types-on-pr) — by storybookjs
-  * [GitHub](https://github.com/storybookjs/storybook/tree/next/.agents/skills/fix-linting-types-on-pr) ⭐ 91,827 | 🐛 1,879 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/storybookjs/storybook/tree/next/.agents/skills/fix-linting-types-on-pr) ⭐ 91,853 | 🐛 1,893 | 🌐 TypeScript | 📅 2026-12-02
 
 * [text-to-speech](https://skillsmp.com/creators/openmontageinc/openmontage/claude-skills-text-to-speech) — by OpenMontageInc
-  * [GitHub](https://github.com/OpenMontageInc/OpenMontage/tree/main/.claude/skills/text-to-speech) ⭐ 84,741 | 🐛 369 | 🌐 Python | 📅 2026-11-16
+  * [GitHub](https://github.com/OpenMontageInc/OpenMontage/tree/main/.claude/skills/text-to-speech) ⭐ 85,063 | 🐛 371 | 🌐 Python | 📅 2026-12-01
 
 * [learn-reverse-engineering](https://skillsmp.com/creators/rohitg00/ai-engineering-from-scratch/claude-skills-learn-reverse-engineering) — by rohitg00
-  * [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/.claude/skills/learn-reverse-engineering) ⭐ 81,311 | 🐛 66 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/.claude/skills/learn-reverse-engineering) ⭐ 81,428 | 🐛 71 | 🌐 Python | 📅 2026-11-30
 
 * [write-manual](https://skillsmp.com/creators/rohitg00/ai-engineering-from-scratch/claude-skills-write-manual) — by rohitg00
-  * [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/.claude/skills/write-manual) ⭐ 81,311 | 🐛 66 | 🌐 Python | 📅 2026-11-30
+  * [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/.claude/skills/write-manual) ⭐ 81,428 | 🐛 71 | 🌐 Python | 📅 2026-11-30
 
 ### AI & LLM Tools
 
 * [cost-aware-llm-pipeline](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-cost-aware-llm-pipeline) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/cost-aware-llm-pipeline) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/cost-aware-llm-pipeline) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [llm-trading-agent-security](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-llm-trading-agent-security) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/llm-trading-agent-security) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/llm-trading-agent-security) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [cost-aware-llm-pipeline](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-cost-aware-llm-pipeline) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/cost-aware-llm-pipeline) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/cost-aware-llm-pipeline) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [llm-trading-agent-security](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-llm-trading-agent-security) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/llm-trading-agent-security) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/llm-trading-agent-security) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [llm-trading-agent-security](https://skillsmp.com/creators/affaan-m/ecc/skills-llm-trading-agent-security) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/llm-trading-agent-security) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/llm-trading-agent-security) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [regex-vs-llm-structured-text](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-regex-vs-llm-structured-text) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/regex-vs-llm-structured-text) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/regex-vs-llm-structured-text) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [regex-vs-llm-structured-text](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-regex-vs-llm-structured-text) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/regex-vs-llm-structured-text) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/regex-vs-llm-structured-text) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [cost-aware-llm-pipeline](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-cost-aware-llm-pipeline) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/cost-aware-llm-pipeline) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/cost-aware-llm-pipeline) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [regex-vs-llm-structured-text](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-regex-vs-llm-structured-text) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/regex-vs-llm-structured-text) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/regex-vs-llm-structured-text) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [prompt-caching-strategy](https://skillsmp.com/creators/affaan-m/ecc/skills-prompt-caching-strategy) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/prompt-caching-strategy) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/prompt-caching-strategy) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [agent-architecture-audit](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-agent-architecture-audit) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/agent-architecture-audit) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/agent-architecture-audit) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [foundation-models-on-device](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-foundation-models-on-device) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/foundation-models-on-device) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/foundation-models-on-device) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [agent-architecture-audit](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-agent-architecture-audit) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-architecture-audit) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-architecture-audit) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [foundation-models-on-device](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-foundation-models-on-device) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/foundation-models-on-device) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/foundation-models-on-device) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [gateguard](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-gateguard) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/gateguard) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/gateguard) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [data-scraper-agent](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-data-scraper-agent) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/data-scraper-agent) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/data-scraper-agent) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [data-scraper-agent](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-data-scraper-agent) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/data-scraper-agent) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/data-scraper-agent) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [data-scraper-agent](https://skillsmp.com/creators/affaan-m/ecc/skills-data-scraper-agent) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/data-scraper-agent) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/data-scraper-agent) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [web-perimeter-owasp-2025-audit](https://skillsmp.com/creators/affaan-m/ecc/skills-web-perimeter-owasp-2025-audit) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/web-perimeter-owasp-2025-audit) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/web-perimeter-owasp-2025-audit) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [llm-wiki](https://skillsmp.com/creators/nousresearch/hermes-agent/optional-skills-research-llm-wiki) — by NousResearch
-  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/llm-wiki) ⭐ 267,387 | 🐛 54,176 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/llm-wiki) ⭐ 267,724 | 🐛 54,096 | 🌐 Python | 📅 2026-12-02
 
 * [gemini](https://skillsmp.com/creators/openclaw/openclaw/skills-gemini) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/gemini) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/gemini) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [tmux](https://skillsmp.com/creators/openclaw/openclaw/skills-tmux) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/tmux) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/tmux) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [prompt-optimizer](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-prompt-optimizer) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/prompt-optimizer) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/prompt-optimizer) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [prompt-optimizer](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-prompt-optimizer) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/prompt-optimizer) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/prompt-optimizer) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [prompt-optimizer](https://skillsmp.com/creators/affaan-m/ecc/skills-prompt-optimizer) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/prompt-optimizer) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/prompt-optimizer) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [hookify-rules](https://skillsmp.com/creators/affaan-m/ecc/skills-hookify-rules) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/hookify-rules) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/hookify-rules) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [skill-comply](https://skillsmp.com/creators/affaan-m/ecc/skills-skill-comply) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/skill-comply) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/skill-comply) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [ecc-recipes](https://skillsmp.com/creators/affaan-m/ecc/skills-ecc-recipes) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/ecc-recipes) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/ecc-recipes) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [eval-harness](https://skillsmp.com/creators/affaan-m/ecc/skills-eval-harness) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/eval-harness) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/eval-harness) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [openclaw-persona-forge](https://skillsmp.com/creators/affaan-m/ecc/skills-openclaw-persona-forge) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/openclaw-persona-forge) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/openclaw-persona-forge) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [counterparty-channel-discipline](https://skillsmp.com/creators/affaan-m/ecc/skills-counterparty-channel-discipline) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/counterparty-channel-discipline) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/counterparty-channel-discipline) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [mcp-server-patterns](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-mcp-server-patterns) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/mcp-server-patterns) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/mcp-server-patterns) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [mcp-server-patterns](https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-mcp-server-patterns) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/mcp-server-patterns) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/mcp-server-patterns) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [mcp-server-patterns](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-mcp-server-patterns) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/mcp-server-patterns) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/mcp-server-patterns) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [agent-experience](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-agent-experience) — by deepseek-ai
-  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/agent-experience) ⭐ 289,489 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/agent-experience) ⭐ 290,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
 
 * [dsh-prose-standard](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-prose-standard) — by deepseek-ai
-  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-prose-standard) ⭐ 289,489 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-prose-standard) ⭐ 290,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
 
 * [darwinian-evolver](https://skillsmp.com/creators/nousresearch/hermes-agent/optional-skills-research-darwinian-evolver) — by NousResearch
-  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/darwinian-evolver) ⭐ 267,387 | 🐛 54,176 | 🌐 Python | 📅 2026-12-01
+  * [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/darwinian-evolver) ⭐ 267,724 | 🐛 54,096 | 🌐 Python | 📅 2026-12-02
 
 * [deslop](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-deslop) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/deslop) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/deslop) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [codebase-design](https://skillsmp.com/creators/mattpocock/skills/skills-engineering-codebase-design) — by mattpocock
-  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design) ⭐ 336,680 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
+  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design) ⭐ 337,704 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
 
 * [agent-security-hardening](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-agent-security-hardening) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-security-hardening) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-security-hardening) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [agent-harness-construction](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-agent-harness-construction) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-harness-construction) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-harness-construction) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [ai-first-engineering](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-ai-first-engineering) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/ai-first-engineering) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/ai-first-engineering) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [ai-regression-testing](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-ai-regression-testing) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/ai-regression-testing) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/ai-regression-testing) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [ai-first-engineering](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-ai-first-engineering) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/ai-first-engineering) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/ai-first-engineering) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [ai-regression-testing](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-ai-regression-testing) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/ai-regression-testing) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/ai-regression-testing) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [ai-first-engineering](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-ai-first-engineering) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/ai-first-engineering) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/ai-first-engineering) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [ai-regression-testing](https://skillsmp.com/creators/affaan-m/ecc/skills-ai-regression-testing) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/ai-regression-testing) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/ai-regression-testing) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [fal-ai-media](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-fal-ai-media) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/fal-ai-media) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/fal-ai-media) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [fal-ai-media](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-fal-ai-media) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/fal-ai-media) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/fal-ai-media) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [fal-ai-media](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-fal-ai-media) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/fal-ai-media) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/fal-ai-media) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [fal-ai-media](https://skillsmp.com/creators/affaan-m/ecc/skills-fal-ai-media) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/fal-ai-media) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/fal-ai-media) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [video-editing](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-video-editing) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/video-editing) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/video-editing) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [agent-harness-construction](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-agent-harness-construction) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/agent-harness-construction) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/agent-harness-construction) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [lead-intelligence](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-lead-intelligence) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/lead-intelligence) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/lead-intelligence) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [video-editing](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-video-editing) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/video-editing) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/video-editing) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [lead-intelligence](https://skillsmp.com/creators/affaan-m/ecc/skills-lead-intelligence) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/lead-intelligence) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/lead-intelligence) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [video-editing](https://skillsmp.com/creators/affaan-m/ecc/skills-video-editing) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/video-editing) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/video-editing) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 ### API Design & Developer Experience
 
 * [oracle](https://skillsmp.com/creators/openclaw/openclaw/skills-oracle) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/oracle) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/oracle) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [openai-whisper-api](https://skillsmp.com/creators/openclaw/openclaw/skills-openai-whisper-api) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper-api) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper-api) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [notion](https://skillsmp.com/creators/openclaw/openclaw/skills-notion) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/notion) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/notion) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [openai-whisper](https://skillsmp.com/creators/openclaw/openclaw/skills-openai-whisper) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [imsg](https://skillsmp.com/creators/openclaw/openclaw/extensions-imessage-skills-imsg) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/imessage/skills/imsg) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/imessage/skills/imsg) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [github](https://skillsmp.com/creators/openclaw/openclaw/extensions-oc-path-src-oc-path-tests-fixtures-real) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/oc-path/src/oc-path/tests/fixtures/real) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/extensions/oc-path/src/oc-path/tests/fixtures/real) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [github](https://skillsmp.com/creators/openclaw/openclaw/skills-github) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/github) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/github) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [trello](https://skillsmp.com/creators/openclaw/openclaw/skills-trello) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/trello) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/trello) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [xurl](https://skillsmp.com/creators/openclaw/openclaw/skills-xurl) — by openclaw
-  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/xurl) ⭐ 395,487 | 🐛 9,517 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/xurl) ⭐ 395,567 | 🐛 9,661 | 🌐 TypeScript | 📅 2026-12-02
 
 * [research](https://skillsmp.com/creators/mattpocock/skills/skills-engineering-research) — by mattpocock
-  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/research) ⭐ 336,680 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
+  * [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/research) ⭐ 337,704 | 🐛 259 | 🌐 Shell | 📅 2026-11-30
 
 * [api-design](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-api-design) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/api-design) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/api-design) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [api-design](https://skillsmp.com/creators/affaan-m/ecc/docs-es-skills-api-design) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/es/skills/api-design) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/es/skills/api-design) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [api-design](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-api-design) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/api-design) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/api-design) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [api-design](https://skillsmp.com/creators/affaan-m/ecc/docs-tr-skills-api-design) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/tr/skills/api-design) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/tr/skills/api-design) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [api-design](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-api-design) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/api-design) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/api-design) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [api-design](https://skillsmp.com/creators/affaan-m/ecc/kiro-skills-api-design) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.kiro/skills/api-design) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.kiro/skills/api-design) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [api-design](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-api-design) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/api-design) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/api-design) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [backend-patterns](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-backend-patterns) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/backend-patterns) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/backend-patterns) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [backend-patterns](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-backend-patterns) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/backend-patterns) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/backend-patterns) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [django-patterns](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-django-patterns) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/django-patterns) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/django-patterns) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/skills-documentation-lookup) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/documentation-lookup) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/documentation-lookup) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [change-impact](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-change-impact) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [change-impact](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-change-impact) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [api-connector-builder](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-api-connector-builder) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/api-connector-builder) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/api-connector-builder) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [flox-environments](https://skillsmp.com/creators/affaan-m/ecc/skills-flox-environments) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/flox-environments) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/flox-environments) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [agent-architecture-audit](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-agent-architecture-audit) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-architecture-audit) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-architecture-audit) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [angular-developer](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-angular-developer) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/angular-developer) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/angular-developer) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [angular-developer](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-angular-developer) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/angular-developer) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/angular-developer) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [dev-team](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-dev-team) — by affaan-m
-  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/dev-team) ⭐ 313,951 | 🐛 254 | 🌐 JavaScript | 📅 2026-11-30
+  * [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/dev-team) ⭐ 315,073 | 🐛 263 | 🌐 JavaScript | 📅 2026-12-01
 
 * [dsh-doc-writing](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-doc-writing) — by deepseek-ai
-  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-doc-writing) ⭐ 289,489 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-doc-writing) ⭐ 290,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
 
 * [dsh-cua-macos-signing](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-cua-macos-signing) — by deepseek-ai
-  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-cua-macos-signing) ⭐ 289,489 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+  * [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-cua-macos-signing) ⭐ 290,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
 
 * [project-graveyard](https://skillsmp.com/creators/shubhamsaboo/awesome-llm-apps/agent-skills-project-graveyard) — by Shubhamsaboo
-  * [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard) ⭐ 146,461 | 🐛 24 | 🌐 Python | 📅 2026-11-29
+  * [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard) ⭐ 146,593 | 🐛 49 | 🌐 Python | 📅 2026-12-02
 
 * [devex-review](https://skillsmp.com/creators/garrytan/gstack/devex-review) — by garrytan
-  * [GitHub](https://github.com/garrytan/gstack/tree/main/devex-review) ⭐ 143,143 | 🐛 42 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/garrytan/gstack/tree/main/devex-review) ⭐ 143,253 | 🐛 50 | 🌐 TypeScript | 📅 2026-12-02
 
 * [plan-devex-review](https://skillsmp.com/creators/garrytan/gstack/plan-devex-review) — by garrytan
-  * [GitHub](https://github.com/garrytan/gstack/tree/main/plan-devex-review) ⭐ 143,143 | 🐛 42 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/garrytan/gstack/tree/main/plan-devex-review) ⭐ 143,253 | 🐛 50 | 🌐 TypeScript | 📅 2026-12-02
 
 * [plan-tune](https://skillsmp.com/creators/garrytan/gstack/plan-tune) — by garrytan
-  * [GitHub](https://github.com/garrytan/gstack/tree/main/plan-tune) ⭐ 143,143 | 🐛 42 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/garrytan/gstack/tree/main/plan-tune) ⭐ 143,253 | 🐛 50 | 🌐 TypeScript | 📅 2026-12-02
 
 * [openai-docs](https://skillsmp.com/creators/openai/codex/codex-rs-skills-src-assets-samples-openai-docs) — by openai
-  * [GitHub](https://github.com/openai/codex/tree/main/codex-rs/skills/src/assets/samples/openai-docs) ⭐ 136,958 | 🐛 29,106 | 🌐 Rust | 📅 2026-12-01
+  * [GitHub](https://github.com/openai/codex/tree/main/codex-rs/skills/src/assets/samples/openai-docs) ⭐ 137,107 | 🐛 29,260 | 🌐 Rust | 📅 2026-12-02
 
 * [design-taste-frontend](https://skillsmp.com/creators/leonxlnx/taste-skill/skills-taste-skill) — by Leonxlnx
-  * [GitHub](https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill) ⭐ 123,842 | 🐛 40 | 🌐 JavaScript | 📅 2026-11-26
+  * [GitHub](https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill) ⭐ 124,547 | 🐛 33 | 🌐 JavaScript | 📅 2026-11-26
 
 * [paperclip-create-plugin](https://skillsmp.com/creators/paperclipai/paperclip/agents-skills-paperclip-create-plugin) — by paperclipai
-  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-create-plugin) ⭐ 118,567 | 🐛 6,790 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-create-plugin) ⭐ 118,896 | 🐛 6,863 | 🌐 TypeScript | 📅 2026-12-02
 
 * [brandkit](https://skillsmp.com/creators/nexu-io/open-design/skills-brandkit) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-presenter-mode](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-presenter-mode-reveal) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-presenter-mode-reveal) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-presenter-mode-reveal) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [html-ppt-presenter-mode](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-html-ppt-presenter-mode-reveal) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/html-ppt-presenter-mode-reveal) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/html-ppt-presenter-mode-reveal) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [ve-terminal-mono](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-ve-terminal-mono) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/ve-terminal-mono) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/ve-terminal-mono) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [imagegen-frontend-web](https://skillsmp.com/creators/nexu-io/open-design/skills-imagegen-frontend-web) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/imagegen-frontend-web) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/imagegen-frontend-web) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 * [webgl-pixel-reveal-gallery](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-webgl-pixel-reveal-gallery) — by nexu-io
-  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/webgl-pixel-reveal-gallery) ⭐ 110,489 | 🐛 1,484 | 🌐 TypeScript | 📅 2026-12-01
+  * [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/webgl-pixel-reveal-gallery) ⭐ 110,720 | 🐛 1,506 | 🌐 TypeScript | 📅 2026-12-02
 
 ## Related
 
@@ -4892,4 +4892,4 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
